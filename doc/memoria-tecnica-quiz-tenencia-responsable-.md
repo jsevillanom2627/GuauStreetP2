@@ -12,7 +12,7 @@
 | **Centro Educativo** | **Centre d'Estudis Politècnics** (Barcelona) |
 | **Alumno / Autor** | **Julio Sevillano Montañez** |
 | **Correo Académico** | `jsevillanom2627@politecnics.barcelona` |
-| **Repositorio GitHub** | `jsevillanom2627lona` |
+| **Repositorio GitHub** | `https://github.com/jsevillanom2627/GuauStreetP2` |
 | **Lenguaje y Entorno** | **Java 17+** / IntelliJ IDEA |
 | **Fecha de Entrega** | Diciembre de 2026 |
 
